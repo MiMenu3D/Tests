@@ -1,4 +1,4 @@
-// Versión: 9th_Design v5.52 (New order and descriptions - Centralized Content & Menu Data with Better Smoke Control
+// Versión: 9th_Design v6.09 (Shadow Control)
 window.MENU_CONFIG = {
   // Configuración general del establecimiento
   restaurante: "9th_Design",
