@@ -72,7 +72,7 @@ window.MENU_CONFIG = {
       nombre: "Confit de pato con verduras",
       precio: "18",
       archivoGLB: "Plato_06.glb",
-      humo: true, // Plato frío: sin humo
+      humo: false, // Plato frío: sin humo
       humoAncho: 20, // ancho en cm (si se omite, usa 20)
       humoAlto: 14,  // alto en cm  (si se omite, usa 14)
       sombraOpacidad: 0.6,
